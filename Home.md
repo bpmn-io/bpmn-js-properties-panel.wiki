@@ -2,5 +2,5 @@ Welcome to the bpmn-js-properties-panel wiki!
 
 # Async
 
-[] async before
-[] async after
+- [ ] async before
+- [ ] async after
