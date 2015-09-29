@@ -12,18 +12,18 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [x] camunda:delegateExpression
 
 ## UserTask
-- [x]: camunda:assignee
-- [x]: camunda:formKey
-- [x]: camunda:candidateUsers
-- [x]: camunda:candidateGroups
-- [x]: camunda:dueDate
-- [x]: camunda:followUpDate
-- [x]: camunda:priority
+- [x] camunda:assignee
+- [x] camunda:formKey
+- [x] camunda:candidateUsers
+- [x] camunda:candidateGroups
+- [x] camunda:dueDate
+- [x] camunda:followUpDate
+- [x] camunda:priority
 
 ## CallActivity
-- [x]: calledElement
-- [x]: calledElementBinding
-- [x]: calledElementVersion
+- [x] calledElement
+- [x] calledElementBinding
+- [x] calledElementVersion
 
 # Multi Instance
 
