@@ -22,8 +22,8 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 
 ## CallActivity
 - [x] calledElement
-- [x] calledElementBinding
-- [x] calledElementVersion
+- [x] camunda:calledElementBinding
+- [x] camunda:calledElementVersion
 
 # Multi Instance
 
