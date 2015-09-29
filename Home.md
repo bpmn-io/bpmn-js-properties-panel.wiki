@@ -22,7 +22,32 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [x] id
 - [x] name
 
+## Escalation
+- [ ] id
+- [ ] name
+- [ ] escalationCode
+
+## EventDefinition
+- [ ] activityRef?
+- [ ] messageRef
+- [ ] signalRef
+- [ ] errorRef
+- [ ] timeDate
+- [ ] timeDuration
+- [ ] timeCycle
+- [ ] camunda:escalationCodeVariable
+- [ ] camunda:errorCodeVariable
+
+## Tasks, Events, Gateways, Subprocess
+- [ ] id
+- [ ] name
+
+## XOR-, OR-Gateway
+- [ ] conditionalExpression
+
 ## UserTask
+- [ ] humanPerformer?
+- [ ] potentialOwner?
 - [x] camunda:assignee
 - [x] camunda:candidateGroups
 - [x] camunda:candidateUsers
@@ -36,6 +61,8 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [ ] camunda:descisionRefVersion
 
 ## ScriptTask
+- [ ] scriptFormat?
+- [ ] script?
 - [ ] camunda:resource
 
 ## CallActivity
@@ -45,24 +72,22 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [ ] camunda:caseBinding
 - [ ] camunda:caseRef
 - [ ] camunda:caseVersion
-
-## Error Events
-- [ ] camunda:errorCodeVariable
-
-## Escalation Events
-- [ ] camunda:escalationCodeVariable
+- [ ] camunda:in
+- [ ] camunda:out
 
 ## Others (not only for a current BPMN Element)
-- [x] messageRef
+- [ ] triggeredByEvent?
+- [ ] cancelActivity
+- [ ] isForCompensation
 - [x] camunda:class
 - [x] camunda:expression
 - [x] camunda:delegateExpression
 - [x] camunda:formKey
 - [x] camunda:initiator
-
 - [ ] camunda:resultVariable
 - [ ] camunda:formHandlerClass
 - [ ] camunda:type
+- [ ] camunda:async
 - [ ] camunda:connector
 - [ ] camunda:connectorId
 - [ ] camunda:constraint
@@ -72,12 +97,10 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [ ] camunda:formData
 - [ ] camunda:formField
 - [ ] camunda:formProperty
-- [ ] camunda:in
 - [ ] camunda:inputParameter
 - [ ] camunda:inputOutput
 - [ ] camunda:list
 - [ ] camunda:map
-- [ ] camunda:out
 - [ ] camunda:outputParameter
 - [ ] camunda:potentialStarter
 - [ ] camunda:properties
@@ -90,6 +113,7 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 
 # Multi Instance
 
+- [ ] isSequential
 - [x] loopCardinality
 - [x] completionCondition
 - [x] camunda:collection
