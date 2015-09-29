@@ -2,31 +2,12 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 
 # General
 
-## Process, Participants
+## Process
+- [ ] id
 - [x] name
 - [x] isExecutable
-
-## ServiceTask
-- [x] camunda:class
-- [x] camunda:expression
-- [x] camunda:delegateExpression
-
-## UserTask
-- [x] camunda:assignee
-- [x] camunda:formKey
-- [x] camunda:candidateUsers
-- [x] camunda:candidateGroups
-- [x] camunda:dueDate
-- [x] camunda:followUpDate
-- [x] camunda:priority
-
-## ReceiveTask
-- [x] messageRef
-
-## CallActivity
-- [x] calledElement
-- [x] camunda:calledElementBinding
-- [x] camunda:calledElementVersion
+- [ ] camunda: candidateStarterGroups
+- [ ] camunda: candidateStarterUsers
 
 ## Message
 - [x] id
@@ -40,6 +21,48 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 ## Signal
 - [x] id
 - [x] name
+
+## UserTask
+- [x] camunda:assignee
+- [x] camunda:candidateGroups
+- [x] camunda:candidateUsers
+- [x] camunda:dueDate
+- [x] camunda:priority
+- [x] camunda:followUpDate
+
+## BusinessRuleTask
+- [ ] camunda:decisionRef
+- [ ] camunda:decisionRefBinding
+- [ ] camunda:descisionRefVersion
+
+## ScriptTask
+- [ ] camunda:resource
+
+## CallActivity
+- [x] calledElement
+- [x] camunda:calledElementBinding
+- [x] camunda:calledElementVersion
+- [ ] camunda:caseBinding
+- [ ] camunda:caseRef
+- [ ] camunda:caseVersion
+
+## Error Events
+- [ ] camunda:errorCodeVariable
+
+## Escalation Events
+- [ ] camunda:escalationCodeVariable
+
+## Others (not only for a current BPMN Element)
+- [x] messageRef
+- [x] camunda:class
+- [x] camunda:expression
+- [x] camunda:delegateExpression
+- [x] camunda:formKey
+- [x] camunda:initiator
+
+- [ ] camunda:resultVariable
+- [ ] camunda:formHandlerClass
+- [ ] camunda:type
 
 # Multi Instance
 
@@ -57,6 +80,7 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [x] camunda:asyncAfter
 - [x] camunda:exclusive
 - [x] camunda:failedJobRetryTimeCycle
+- [ ] camunda:jobPriority
 
 # Documentation
 
