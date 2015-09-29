@@ -20,6 +20,9 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [x] camunda:followUpDate
 - [x] camunda:priority
 
+## ReceiveTask
+- [x] messageRef
+
 ## CallActivity
 - [x] calledElement
 - [x] camunda:calledElementBinding
@@ -28,6 +31,7 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 # Multi Instance
 
 - [x] loopCardinality
+- [x] completionCondition
 - [x] camunda:collection
 - [x] camunda:elementVariable
 - [x] camunda:exclusive
