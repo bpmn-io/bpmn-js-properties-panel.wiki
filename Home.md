@@ -6,8 +6,8 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [ ] id
 - [x] name
 - [x] isExecutable
-- [ ] camunda: candidateStarterGroups
-- [ ] camunda: candidateStarterUsers
+- [ ] camunda:candidateStarterGroups
+- [ ] camunda:candidateStarterUsers
 
 ## Message
 - [x] id
@@ -63,6 +63,30 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [ ] camunda:resultVariable
 - [ ] camunda:formHandlerClass
 - [ ] camunda:type
+- [ ] camunda:connector
+- [ ] camunda:connectorId
+- [ ] camunda:constraint
+- [ ] camunda:entry
+- [ ] camunda:executionListener
+- [ ] camunda:field
+- [ ] camunda:formData
+- [ ] camunda:formField
+- [ ] camunda:formProperty
+- [ ] camunda:in
+- [ ] camunda:inputParameter
+- [ ] camunda:inputOutput
+- [ ] camunda:list
+- [ ] camunda:map
+- [ ] camunda:out
+- [ ] camunda:outputParameter
+- [ ] camunda:potentialStarter
+- [ ] camunda:properties
+- [ ] camunda:property
+- [ ] camunda:script
+- [ ] camunda:string
+- [ ] camunda:taskListener
+- [ ] camunda:validation
+- [ ] camunda:value
 
 # Multi Instance
 
