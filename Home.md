@@ -2,7 +2,7 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 
 # General
 
-## Process
+## Process, Participants
 - [x] name
 - [x] isExecutable
 
@@ -27,6 +27,19 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [x] calledElement
 - [x] camunda:calledElementBinding
 - [x] camunda:calledElementVersion
+
+## Message
+- [x] id
+- [x] name
+
+## Error
+- [x] id
+- [x] name
+- [x] errorCode
+
+## Signal
+- [x] id
+- [x] name
 
 # Multi Instance
 
