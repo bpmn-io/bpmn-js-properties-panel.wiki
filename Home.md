@@ -111,6 +111,7 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 
 - [ ] standardLoopCharacteristics (isLoop)
 - [ ] isSequential
+- [x] multiInstanceLoopCharacteristics
 - [x] loopCardinality
 - [x] completionCondition
 - [x] camunda:collection
