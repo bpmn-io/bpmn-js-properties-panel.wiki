@@ -98,25 +98,12 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [ ] camunda:type
 - [ ] camunda:connector
 - [ ] camunda:connectorId
-- [ ] camunda:constraint
-- [ ] camunda:entry
 - [ ] camunda:executionListener
 - [ ] camunda:field
-- [ ] camunda:formData
-- [ ] camunda:formField
 - [ ] camunda:formProperty
-- [ ] camunda:inputParameter
-- [ ] camunda:inputOutput
-- [ ] camunda:list
-- [ ] camunda:map
-- [ ] camunda:outputParameter
 - [ ] camunda:potentialStarter
-- [ ] camunda:properties
-- [ ] camunda:property
 - [ ] camunda:string
 - [ ] camunda:taskListener
-- [ ] camunda:validation
-- [ ] camunda:value
 - [ ] camunda:candidateStarterGroups
 - [ ] camunda:candidateStarterUsers
 
@@ -139,6 +126,32 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [x] camunda:exclusive
 - [x] camunda:failedJobRetryTimeCycle
 - [ ] camunda:jobPriority
+
+# Extension Elements
+
+- [ ] id
+- [ ] name
+- [ ] defaultValue
+- [ ] label
+- [ ] type
+- [ ] value
+- [ ] config
+- [ ] scriptFormat
+- [ ] script
+- [ ] camunda:resource
+- [ ] camunda:formData
+- [ ] camunda:formField
+- [ ] camunda:validation
+- [ ] camunda:constraint
+- [ ] camunda:value
+- [ ] camunda:properties
+- [ ] camunda:property
+- [ ] camunda:inputParameter
+- [ ] camunda:inputOutput
+- [ ] camunda:outputParameter
+- [ ] camunda:list
+- [ ] camunda:map
+- [ ] camunda:entry
 
 # Documentation
 
