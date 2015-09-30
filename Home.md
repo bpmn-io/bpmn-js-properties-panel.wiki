@@ -13,16 +13,16 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [ ] name 
 
 ## Message
-- [x] id
+- [ ] id
 - [x] name
 
 ## Error
-- [x] id
+- [ ] id
 - [x] name
 - [x] errorCode
 
 ## Signal
-- [x] id
+- [ ] id
 - [x] name
 
 ## Escalation
