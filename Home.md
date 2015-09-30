@@ -113,7 +113,6 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [ ] camunda:potentialStarter
 - [ ] camunda:properties
 - [ ] camunda:property
-- [ ] camunda:script
 - [ ] camunda:string
 - [ ] camunda:taskListener
 - [ ] camunda:validation
