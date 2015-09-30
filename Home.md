@@ -6,8 +6,10 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [ ] id
 - [x] name
 - [x] isExecutable
-- [ ] camunda:candidateStarterGroups
-- [ ] camunda:candidateStarterUsers
+
+## DataObjects
+- [ ] id
+- [ ] name 
 
 ## Message
 - [x] id
@@ -27,8 +29,13 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [ ] name
 - [ ] escalationCode
 
+## DataStores
+- [ ] id
+- [ ] name
+
 ## EventDefinition
-- [ ] activityRef?
+- [ ] cancelActivity
+- [ ] activityRef
 - [ ] messageRef
 - [ ] signalRef
 - [ ] errorRef
@@ -37,6 +44,7 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [ ] timeCycle
 - [ ] camunda:escalationCodeVariable
 - [ ] camunda:errorCodeVariable
+- [ ] camunda:async
 
 ## Tasks, Events, Gateways, Subprocess
 - [ ] id
@@ -61,8 +69,8 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [ ] camunda:descisionRefVersion
 
 ## ScriptTask
-- [ ] scriptFormat?
-- [ ] script?
+- [ ] scriptFormat
+- [ ] script
 - [ ] camunda:resource
 
 ## CallActivity
@@ -76,9 +84,10 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [ ] camunda:out
 
 ## Others (not only for a current BPMN Element)
-- [ ] triggeredByEvent?
-- [ ] cancelActivity
+- [ ] default
+- [ ] triggeredByEvent
 - [ ] isForCompensation
+- [ ] waitForCompletion
 - [x] camunda:class
 - [x] camunda:expression
 - [x] camunda:delegateExpression
@@ -87,7 +96,6 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [ ] camunda:resultVariable
 - [ ] camunda:formHandlerClass
 - [ ] camunda:type
-- [ ] camunda:async
 - [ ] camunda:connector
 - [ ] camunda:connectorId
 - [ ] camunda:constraint
@@ -110,9 +118,12 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [ ] camunda:taskListener
 - [ ] camunda:validation
 - [ ] camunda:value
+- [ ] camunda:candidateStarterGroups
+- [ ] camunda:candidateStarterUsers
 
 # Multi Instance
 
+- [ ] standardLoopCharacteristics (isLoop)
 - [ ] isSequential
 - [x] loopCardinality
 - [x] completionCondition
