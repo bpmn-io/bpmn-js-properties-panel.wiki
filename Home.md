@@ -51,8 +51,8 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [ ] conditionalExpression
 
 ## UserTask
-- [ ] humanPerformer?
-- [ ] potentialOwner?
+- [ ] humanPerformer
+- [ ] potentialOwner
 - [x] camunda:assignee
 - [x] camunda:candidateGroups
 - [x] camunda:candidateUsers
