@@ -2,9 +2,10 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 
 # General
 
-## Process
 - [ ] id
 - [x] name
+
+## Process
 - [x] isExecutable
 
 ## DataObjects
@@ -45,10 +46,6 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [ ] camunda:escalationCodeVariable
 - [ ] camunda:errorCodeVariable
 - [ ] camunda:async
-
-## Tasks, Events, Gateways, Subprocess
-- [ ] id
-- [ ] name
 
 ## XOR-, OR-Gateway
 - [ ] conditionalExpression
