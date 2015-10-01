@@ -39,6 +39,7 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [x] messageRef
 - [x] signalRef
 - [x] errorRef
+- [ ] escalationRef
 - [x] timeDate
 - [x] timeDuration
 - [x] timeCycle
