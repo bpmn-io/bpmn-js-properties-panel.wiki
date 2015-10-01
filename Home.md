@@ -39,9 +39,9 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [x] messageRef
 - [x] signalRef
 - [x] errorRef
-- [ ] timeDate
-- [ ] timeDuration
-- [ ] timeCycle
+- [x] timeDate
+- [x] timeDuration
+- [x] timeCycle
 - [ ] camunda:escalationCodeVariable
 - [ ] camunda:errorCodeVariable
 - [ ] camunda:async
