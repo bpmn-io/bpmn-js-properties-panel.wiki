@@ -19,7 +19,7 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 ## Error
 - [ ] id
 - [x] name
-- [x] errorCode
+- [ ] errorCode
 
 ## Signal
 - [ ] id
