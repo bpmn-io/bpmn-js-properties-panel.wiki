@@ -35,7 +35,6 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [ ] name
 
 ## EventDefinition
-- [ ] cancelActivity
 - [ ] activityRef
 - [x] messageRef
 - [x] signalRef
