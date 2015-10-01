@@ -106,7 +106,6 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 
 # Multi Instance
 
-- [x] multiInstanceLoopCharacteristics
 - [x] loopCardinality
 - [x] completionCondition
 - [x] camunda:collection
