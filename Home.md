@@ -37,9 +37,9 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 ## EventDefinition
 - [ ] cancelActivity
 - [ ] activityRef
-- [ ] messageRef
-- [ ] signalRef
-- [ ] errorRef
+- [x] messageRef
+- [x] signalRef
+- [x] errorRef
 - [ ] timeDate
 - [ ] timeDuration
 - [ ] timeCycle
@@ -106,8 +106,6 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 
 # Multi Instance
 
-- [ ] standardLoopCharacteristics (isLoop)
-- [ ] isSequential
 - [x] multiInstanceLoopCharacteristics
 - [x] loopCardinality
 - [x] completionCondition
