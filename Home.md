@@ -3,7 +3,6 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 # General
 
 - [ ] id
-- [x] name
 
 ## Process
 - [x] isExecutable
