@@ -26,7 +26,7 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 
 ## Escalation
 - [ ] id
-- [ ] name
+- [x] name
 - [ ] escalationCode
 
 ## DataStores
@@ -38,7 +38,7 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [x] messageRef
 - [x] signalRef
 - [x] errorRef
-- [ ] escalationRef
+- [x] escalationRef
 - [x] timeDate
 - [x] timeDuration
 - [x] timeCycle
