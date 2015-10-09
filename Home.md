@@ -2,35 +2,35 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 
 # General
 
-- [ ] id
+- [x] id
 
 ## Process
 - [x] isExecutable
 
 ## DataObjects
-- [ ] id
+- [x] id
 - [ ] name 
 
 ## Message
-- [ ] id
+- [x] id
 - [x] name
 
 ## Error
-- [ ] id
+- [x] id
 - [x] name
 - [ ] errorCode
 
 ## Signal
-- [ ] id
+- [x] id
 - [x] name
 
 ## Escalation
-- [ ] id
+- [x] id
 - [x] name
 - [ ] escalationCode
 
 ## DataStores
-- [ ] id
+- [x] id
 - [ ] name
 
 ## EventDefinition
@@ -68,6 +68,7 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [ ] scriptFormat
 - [ ] script
 - [ ] camunda:resource
+- [ ] camunda:resultVariable
 
 ## CallActivity
 - [x] calledElement
@@ -89,7 +90,7 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [x] camunda:delegateExpression
 - [x] camunda:formKey
 - [x] camunda:initiator
-- [ ] camunda:resultVariable
+- [x] camunda:resultVariable
 - [ ] camunda:formHandlerClass
 - [ ] camunda:type
 - [ ] camunda:connector
@@ -123,8 +124,6 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 
 # Extension Elements
 
-- [ ] id
-- [ ] name
 - [ ] defaultValue
 - [ ] label
 - [ ] type
