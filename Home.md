@@ -60,9 +60,9 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [x] camunda:followUpDate
 
 ## BusinessRuleTask
-- [ ] camunda:decisionRef
-- [ ] camunda:decisionRefBinding
-- [ ] camunda:descisionRefVersion
+- [x] camunda:decisionRef
+- [x] camunda:decisionRefBinding
+- [x] camunda:descisionRefVersion
 
 ## ScriptTask
 - [ ] scriptFormat
