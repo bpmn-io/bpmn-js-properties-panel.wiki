@@ -46,7 +46,7 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [ ] camunda:errorCodeVariable
 - [ ] camunda:async
 
-## XOR-, OR-Gateway
+## Sequence Flow
 - [ ] conditionalExpression
 
 ## UserTask
