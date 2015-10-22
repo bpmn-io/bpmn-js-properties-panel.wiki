@@ -81,9 +81,6 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [ ] camunda:out
 
 ## Others (not only for a current BPMN Element)
-- [ ] default (default flow)
-- [ ] triggeredByEvent
-- [ ] isForCompensation
 - [ ] waitForCompletion
 - [x] camunda:class
 - [x] camunda:expression
