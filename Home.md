@@ -47,7 +47,7 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [ ] camunda:async
 
 ## Sequence Flow
-- [ ] conditionalExpression
+- [x] conditionalExpression
 
 ## UserTask
 - [ ] humanPerformer
