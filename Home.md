@@ -93,7 +93,7 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 - [ ] camunda:formHandlerClass
 - [ ] camunda:connector
 - [ ] camunda:connectorId
-- [ ] camunda:executionListener
+- [x] camunda:executionListener
 - [ ] camunda:field
 - [ ] camunda:formProperty
 - [ ] camunda:potentialStarter
