@@ -82,6 +82,7 @@ List for supported BPMN Properties in the bpmn-js-properties-panel
 
 ## Others (not only for a current BPMN Element)
 - [ ] waitForCompletion
+- [ ] language
 - [x] camunda:class
 - [x] camunda:expression
 - [x] camunda:delegateExpression
