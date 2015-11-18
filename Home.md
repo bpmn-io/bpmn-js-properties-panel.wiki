@@ -1,4 +1,6 @@
-List for supported BPMN Properties in the bpmn-js-properties-panel
+List for supported BPMN Properties in the bpmn-js-properties-panel.
+
+Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-extensions/).
 
 # General
 
