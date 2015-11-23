@@ -67,10 +67,10 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 - [x] camunda:descisionRefVersion
 
 ## ScriptTask
-- [ ] scriptFormat
-- [ ] script
-- [ ] camunda:resource
-- [ ] camunda:resultVariable
+- [x] scriptFormat
+- [x] script
+- [x] camunda:resource
+- [x] camunda:resultVariable
 
 ## CallActivity
 - [x] calledElement
@@ -84,7 +84,7 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 
 ## Others (not only for a current BPMN Element)
 - [ ] waitForCompletion
-- [ ] language
+- [x] language
 - [x] camunda:class
 - [x] camunda:expression
 - [x] camunda:delegateExpression
@@ -130,9 +130,9 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 - [ ] type
 - [ ] value
 - [ ] config
-- [ ] scriptFormat
-- [ ] script
-- [ ] camunda:resource
+- [x] scriptFormat
+- [x] script
+- [x] camunda:resource
 - [ ] camunda:formData
 - [ ] camunda:formField
 - [ ] camunda:validation
