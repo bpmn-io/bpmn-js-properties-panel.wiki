@@ -20,7 +20,7 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 ## Error
 - [x] id
 - [x] name
-- [ ] errorCode
+- [x] errorCode
 
 ## Signal
 - [x] id
@@ -29,7 +29,7 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 ## Escalation
 - [x] id
 - [x] name
-- [ ] escalationCode
+- [x] escalationCode
 
 ## DataStores
 - [x] id
@@ -101,7 +101,7 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 - [ ] camunda:formProperty
 - [ ] camunda:potentialStarter
 - [ ] camunda:string
-- [ ] camunda:taskListener
+- [x] camunda:taskListener
 - [ ] camunda:candidateStarterGroups
 - [ ] camunda:candidateStarterUsers
 
