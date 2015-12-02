@@ -44,8 +44,8 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 - [x] timeDate
 - [x] timeDuration
 - [x] timeCycle
-- [ ] camunda:escalationCodeVariable
-- [ ] camunda:errorCodeVariable
+- [x] camunda:escalationCodeVariable
+- [x] camunda:errorCodeVariable
 - [ ] camunda:async
 
 ## Sequence Flow
