@@ -76,9 +76,9 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 - [x] calledElement
 - [x] camunda:calledElementBinding
 - [x] camunda:calledElementVersion
-- [ ] camunda:caseBinding
-- [ ] camunda:caseRef
-- [ ] camunda:caseVersion
+- [x] camunda:caseBinding
+- [x] camunda:caseRef
+- [x] camunda:caseVersion
 - [ ] camunda:in
 - [ ] camunda:out
 
