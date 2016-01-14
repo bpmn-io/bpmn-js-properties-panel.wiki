@@ -89,7 +89,7 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 - [x] camunda:expression
 - [x] camunda:delegateExpression
 - [x] camunda:formKey
-- [ ] camunda:initiator
+- [x] camunda:initiator
 - [x] camunda:resultVariable
 - [x] camunda:type
 - [x] camunda:topic
