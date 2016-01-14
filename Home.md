@@ -46,7 +46,7 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 - [x] timeCycle
 - [x] camunda:escalationCodeVariable
 - [x] camunda:errorCodeVariable
-- [x] camunda:async
+- [ ] camunda:async
 
 ## Sequence Flow
 - [x] conditionalExpression
