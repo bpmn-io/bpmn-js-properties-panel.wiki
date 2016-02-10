@@ -133,19 +133,19 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 - [x] scriptFormat
 - [x] script
 - [x] camunda:resource
-- [ ] camunda:formData
-- [ ] camunda:formField
+- [x] camunda:formData
+- [x] camunda:formField
 - [ ] camunda:validation
 - [ ] camunda:constraint
-- [ ] camunda:value
+- [x] camunda:value
 - [ ] camunda:properties
 - [ ] camunda:property
-- [ ] camunda:inputParameter
-- [ ] camunda:inputOutput
-- [ ] camunda:outputParameter
-- [ ] camunda:list
-- [ ] camunda:map
-- [ ] camunda:entry
+- [x] camunda:inputParameter
+- [x] camunda:inputOutput
+- [x] camunda:outputParameter
+- [x] camunda:list
+- [x] camunda:map
+- [x] camunda:entry
 
 # Documentation
 
