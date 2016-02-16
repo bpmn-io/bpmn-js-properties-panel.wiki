@@ -37,6 +37,7 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 
 ## EventDefinition
 - [ ] activityRef
+- [ ] waitForCompletion
 - [x] messageRef
 - [x] signalRef
 - [x] errorRef
@@ -135,7 +136,6 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 - [x] camunda:script
 - [x] scriptFormat
 - [x] key
-
 - [ ] camunda:connector
 - [ ] camunda:connectorId
 
@@ -144,7 +144,6 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 - [x] documentation
 
 ## Others (not only for a current BPMN Element)
-- [ ] waitForCompletion
 - [x] language
 - [x] camunda:class
 - [x] camunda:expression
