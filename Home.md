@@ -87,6 +87,8 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 - [x] camunda:caseVersion
 - [ ] camunda:in
 - [ ] camunda:out
+- [ ] camunda:properties
+- [ ] camunda:property
 - [x] businessKey
 - [ ] variables
 - [ ] source
@@ -119,8 +121,6 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 - [x] camunda:validation
 - [x] camunda:constraint
 - [x] camunda:value
-- [ ] camunda:properties
-- [ ] camunda:property
 - [x] defaultValue
 - [x] label
 - [x] type
@@ -172,3 +172,7 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 - [ ] camunda:potentialStarter
 - [ ] camunda:candidateStarterGroups
 - [ ] camunda:candidateStarterUsers
+
+# Extensions (for all Base Elements)
+- [ ] camunda:properties
+- [ ] camunda:property
