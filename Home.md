@@ -146,13 +146,13 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 - [x] camunda:map
 - [x] camunda:entry
 - [x] camunda:value
+- [x] camunda:script
+- [x] scriptFormat
 - [x] key
 
 # Extension Elements
 
 - [ ] value
-- [x] scriptFormat
-- [x] script
 - [x] camunda:resource
 - [ ] camunda:properties
 - [ ] camunda:property
