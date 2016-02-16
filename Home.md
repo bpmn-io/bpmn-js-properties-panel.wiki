@@ -11,7 +11,7 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 
 ## DataObjects
 - [x] id
-- [ ] name 
+- [x] name 
 
 ## Message
 - [x] id
@@ -33,7 +33,7 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 
 ## DataStores
 - [x] id
-- [ ] name
+- [x] name
 
 ## EventDefinition
 - [ ] activityRef
