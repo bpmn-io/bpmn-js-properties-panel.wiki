@@ -157,7 +157,6 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 - [x] camunda:taskListener
 - [ ] camunda:formHandlerClass
 - [ ] camunda:field
-- [ ] camunda:formProperty
 - [ ] camunda:potentialStarter
 - [ ] camunda:string
 - [ ] camunda:candidateStarterGroups
