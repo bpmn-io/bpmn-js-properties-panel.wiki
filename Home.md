@@ -51,6 +51,8 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 
 ## Sequence Flow
 - [x] conditionalExpression
+- [x] language
+- [x] camunda:resource
 
 ## UserTask/StartEvent
 - [ ] humanPerformer
@@ -155,7 +157,8 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 - [x] documentation
 
 ## Others (not only for a current BPMN Element)
-- [x] language
+- [x] scriptFormat
+- [x] script
 - [x] camunda:class
 - [x] camunda:expression
 - [x] camunda:delegateExpression
@@ -164,6 +167,8 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 - [x] camunda:topic
 - [x] camunda:executionListener
 - [x] camunda:taskListener
+- [x] camunda:script
+- [x] camunda:resource
 - [ ] camunda:potentialStarter
 - [ ] camunda:candidateStarterGroups
 - [ ] camunda:candidateStarterUsers
