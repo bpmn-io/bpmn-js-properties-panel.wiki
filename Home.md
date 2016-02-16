@@ -81,29 +81,12 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 - [x] camunda:caseVersion
 - [ ] camunda:in
 - [ ] camunda:out
-
-## Others (not only for a current BPMN Element)
-- [ ] waitForCompletion
-- [x] language
-- [x] camunda:class
-- [x] camunda:expression
-- [x] camunda:delegateExpression
-- [x] camunda:formKey
-- [x] camunda:initiator
-- [x] camunda:resultVariable
-- [x] camunda:type
-- [x] camunda:topic
-- [ ] camunda:formHandlerClass
-- [ ] camunda:connector
-- [ ] camunda:connectorId
-- [x] camunda:executionListener
-- [ ] camunda:field
-- [ ] camunda:formProperty
-- [ ] camunda:potentialStarter
-- [ ] camunda:string
-- [x] camunda:taskListener
-- [ ] camunda:candidateStarterGroups
-- [ ] camunda:candidateStarterUsers
+- [x] businessKey
+- [ ] variables
+- [ ] source
+- [ ] sourceExpression
+- [ ] target
+- [ ] local
 
 # Multi Instance
 
@@ -130,12 +113,15 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 - [x] camunda:validation
 - [x] camunda:constraint
 - [x] camunda:value
+- [ ] camunda:properties
+- [ ] camunda:property
 - [x] defaultValue
 - [x] label
 - [x] type
 - [x] name
 - [x] id
 - [x] config
+- [ ] value
 
 # Input/Output Parameters
 
@@ -150,13 +136,29 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 - [x] scriptFormat
 - [x] key
 
-# Extension Elements
-
-- [ ] value
-- [x] camunda:resource
-- [ ] camunda:properties
-- [ ] camunda:property
-
 # Documentation
 
 - [x] documentation
+
+## Others (not only for a current BPMN Element)
+- [ ] waitForCompletion
+- [x] language
+- [x] camunda:class
+- [x] camunda:expression
+- [x] camunda:delegateExpression
+- [x] camunda:formKey
+- [x] camunda:initiator
+- [x] camunda:resultVariable
+- [x] camunda:type
+- [x] camunda:topic
+- [x] camunda:executionListener
+- [x] camunda:taskListener
+- [ ] camunda:formHandlerClass
+- [ ] camunda:connector
+- [ ] camunda:connectorId
+- [ ] camunda:field
+- [ ] camunda:formProperty
+- [ ] camunda:potentialStarter
+- [ ] camunda:string
+- [ ] camunda:candidateStarterGroups
+- [ ] camunda:candidateStarterUsers
