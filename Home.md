@@ -123,7 +123,7 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 - [x] config
 - [ ] value
 
-# Input/Output Parameters
+# Input/Output Parameters + Connector
 
 - [x] camunda:inputParameter
 - [x] camunda:inputOutput
@@ -135,6 +135,9 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 - [x] camunda:script
 - [x] scriptFormat
 - [x] key
+
+- [ ] camunda:connector
+- [ ] camunda:connectorId
 
 # Documentation
 
@@ -154,8 +157,6 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 - [x] camunda:executionListener
 - [x] camunda:taskListener
 - [ ] camunda:formHandlerClass
-- [ ] camunda:connector
-- [ ] camunda:connectorId
 - [ ] camunda:field
 - [ ] camunda:formProperty
 - [ ] camunda:potentialStarter
