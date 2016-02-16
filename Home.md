@@ -52,15 +52,18 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 ## Sequence Flow
 - [x] conditionalExpression
 
-## UserTask
+## UserTask/StartEvent
 - [ ] humanPerformer
 - [ ] potentialOwner
+- [x] camunda:formKey
 - [x] camunda:assignee
 - [x] camunda:candidateGroups
 - [x] camunda:candidateUsers
 - [x] camunda:dueDate
 - [x] camunda:priority
 - [x] camunda:followUpDate
+- [x] camunda:initiator
+- [ ] camunda:formHandlerClass
 
 ## BusinessRuleTask
 - [x] camunda:decisionRef
@@ -139,6 +142,14 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 - [ ] camunda:connector
 - [ ] camunda:connectorId
 
+# Field Injection
+
+- [ ] camunda:field
+- [ ] camunda:string
+- [ ] camunda:expression
+- [ ] stringValue
+- [ ] expression
+
 # Documentation
 
 - [x] documentation
@@ -148,16 +159,11 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 - [x] camunda:class
 - [x] camunda:expression
 - [x] camunda:delegateExpression
-- [x] camunda:formKey
-- [x] camunda:initiator
 - [x] camunda:resultVariable
 - [x] camunda:type
 - [x] camunda:topic
 - [x] camunda:executionListener
 - [x] camunda:taskListener
-- [ ] camunda:formHandlerClass
-- [ ] camunda:field
 - [ ] camunda:potentialStarter
-- [ ] camunda:string
 - [ ] camunda:candidateStarterGroups
 - [ ] camunda:candidateStarterUsers
