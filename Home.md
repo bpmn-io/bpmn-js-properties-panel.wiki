@@ -36,8 +36,8 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 - [x] name
 
 ## EventDefinition
-- [ ] activityRef
-- [ ] waitForCompletion
+- [x] activityRef
+- [x] waitForCompletion
 - [x] messageRef
 - [x] signalRef
 - [x] errorRef
@@ -119,15 +119,15 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 - [x] camunda:validation
 - [x] camunda:constraint
 - [x] camunda:value
-- [ ] camunda:properties
-- [ ] camunda:property
+- [x] camunda:properties
+- [x] camunda:property
 - [x] defaultValue
 - [x] label
 - [x] type
 - [x] name
 - [x] id
 - [x] config
-- [ ] value
+- [x] value
 
 # Input/Output Parameters + Connector
 
