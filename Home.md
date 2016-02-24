@@ -141,8 +141,8 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 - [x] camunda:script
 - [x] scriptFormat
 - [x] key
-- [ ] camunda:connector
-- [ ] camunda:connectorId
+- [x] camunda:connector
+- [x] camunda:connectorId
 
 # Field Injection
 
