@@ -84,14 +84,14 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 - [x] camunda:caseBinding
 - [x] camunda:caseRef
 - [x] camunda:caseVersion
-- [ ] camunda:in
-- [ ] camunda:out
+- [x] camunda:in
+- [x] camunda:out
 - [x] businessKey
-- [ ] variables
-- [ ] source
-- [ ] sourceExpression
-- [ ] target
-- [ ] local
+- [x] variables
+- [x] source
+- [x] sourceExpression
+- [x] target
+- [x] local
 
 # Multi Instance
 
@@ -174,5 +174,5 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 - [ ] camunda:candidateStarterUsers
 
 # Extensions (for all Base Elements)
-- [ ] camunda:properties
-- [ ] camunda:property
+- [x] camunda:properties
+- [x] camunda:property
