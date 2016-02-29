@@ -176,3 +176,6 @@ Defined [here](https://docs.camunda.org/manual/latest/reference/bpmn20/custom-ex
 # Extensions (for all Base Elements)
 - [x] camunda:properties
 - [x] camunda:property
+- [x] value
+- [x] name
+- [ ] id
